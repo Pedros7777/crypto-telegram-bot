@@ -25,5 +25,6 @@ python bot.py
 ```
 
 Then open your Telegram app and talk to your bot 🚀
+4. Enjoy!
 
 ---
